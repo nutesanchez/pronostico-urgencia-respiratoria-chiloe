@@ -1,0 +1,46 @@
+Canal,Periodo,Pronóstico,Concordancia (%),Kappa
+OPS,2024-2025,Línea base,34.3,0.0
+OPS,2024-2025,Persistencia,48.6,0.29
+OPS,2024-2025,SARIMA,56.2,0.401
+OPS,2024-2025,XGBoost,52.4,0.347
+OPS,2024-2025,ELM,45.7,0.263
+OPS,2024,Línea base,46.2,0.0
+OPS,2024,Persistencia,53.8,0.319
+OPS,2024,SARIMA,55.8,0.361
+OPS,2024,XGBoost,55.8,0.33
+OPS,2024,ELM,40.4,0.187
+OPS,2025,Línea base,22.6,0.0
+OPS,2025,Persistencia,43.4,0.252
+OPS,2025,SARIMA,56.6,0.419
+OPS,2025,XGBoost,49.1,0.319
+OPS,2025,ELM,50.9,0.333
+Bortman4,2024-2025,Línea base,33.3,0.011
+Bortman4,2024-2025,Persistencia,47.6,0.208
+Bortman4,2024-2025,SARIMA,49.5,0.268
+Bortman4,2024-2025,XGBoost,47.6,0.262
+Bortman4,2024-2025,ELM,39.0,0.143
+Bortman4,2024,Línea base,46.2,0.169
+Bortman4,2024,Persistencia,50.0,0.02
+Bortman4,2024,SARIMA,44.2,0.068
+Bortman4,2024,XGBoost,55.8,0.27
+Bortman4,2024,ELM,38.5,0.073
+Bortman4,2025,Línea base,20.8,-0.117
+Bortman4,2025,Persistencia,45.3,0.26
+Bortman4,2025,SARIMA,54.7,0.388
+Bortman4,2025,XGBoost,39.6,0.19
+Bortman4,2025,ELM,39.6,0.192
+Bortman3,2024-2025,Línea base,69.5,0.0
+Bortman3,2024-2025,Persistencia,64.8,0.216
+Bortman3,2024-2025,SARIMA,67.6,0.271
+Bortman3,2024-2025,XGBoost,64.8,0.242
+Bortman3,2024-2025,ELM,61.9,0.263
+Bortman3,2024,Línea base,80.8,0.0
+Bortman3,2024,Persistencia,69.2,-0.02
+Bortman3,2024,SARIMA,69.2,-0.022
+Bortman3,2024,XGBoost,76.9,0.349
+Bortman3,2024,ELM,69.2,0.257
+Bortman3,2025,Línea base,58.5,0.0
+Bortman3,2025,Persistencia,60.4,0.291
+Bortman3,2025,SARIMA,66.0,0.385
+Bortman3,2025,XGBoost,52.8,0.15
+Bortman3,2025,ELM,54.7,0.239

@@ -1,0 +1,41 @@
+Canal,Horizonte,Pronóstico,Semanas,Concordancia (%),Kappa,IC 95% inf,IC 95% sup
+Bortman4,1,Línea base,26,34.6,0.013,-0.252,0.254
+Bortman4,1,Persistencia,26,69.2,0.554,0.284,0.786
+Bortman4,1,SARIMA,26,76.9,0.672,0.407,0.89
+Bortman4,1,XGBoost,26,65.4,0.508,0.207,0.764
+Bortman4,1,ELM,26,61.5,0.454,0.165,0.699
+Bortman4,2,Línea base,26,30.8,0.0,-0.22,0.202
+Bortman4,2,Persistencia,26,46.2,0.254,0.01,0.507
+Bortman4,2,SARIMA,26,46.2,0.251,-0.016,0.519
+Bortman4,2,XGBoost,26,46.2,0.26,0.006,0.508
+Bortman4,2,ELM,26,30.8,0.053,-0.182,0.293
+Bortman4,3,Línea base,26,34.6,0.013,-0.232,0.23
+Bortman4,3,Persistencia,26,34.6,-0.047,-0.273,0.218
+Bortman4,3,SARIMA,26,34.6,0.005,-0.235,0.254
+Bortman4,3,XGBoost,26,34.6,0.047,-0.182,0.297
+Bortman4,3,ELM,26,26.9,0.0,-0.227,0.237
+Bortman4,4,Línea base,27,33.3,0.049,-0.166,0.239
+Bortman4,4,Persistencia,27,40.7,0.029,-0.208,0.282
+Bortman4,4,SARIMA,27,40.7,0.096,-0.167,0.345
+Bortman4,4,XGBoost,27,44.4,0.224,0.025,0.429
+Bortman4,4,ELM,27,37.0,0.061,-0.179,0.301
+OPS,1,Línea base,26,30.8,0.0,0.0,0.0
+OPS,1,Persistencia,26,61.5,0.484,0.24,0.724
+OPS,1,SARIMA,26,61.5,0.486,0.217,0.731
+OPS,1,XGBoost,26,61.5,0.484,0.229,0.731
+OPS,1,ELM,26,57.7,0.426,0.17,0.678
+OPS,2,Línea base,26,30.8,0.0,0.0,0.0
+OPS,2,Persistencia,26,53.8,0.366,0.097,0.624
+OPS,2,SARIMA,26,53.8,0.37,0.102,0.625
+OPS,2,XGBoost,26,53.8,0.363,0.094,0.622
+OPS,2,ELM,26,50.0,0.312,0.068,0.569
+OPS,3,Línea base,26,34.6,0.0,0.0,0.0
+OPS,3,Persistencia,26,50.0,0.306,0.049,0.56
+OPS,3,SARIMA,26,57.7,0.425,0.163,0.671
+OPS,3,XGBoost,26,46.2,0.245,0.015,0.48
+OPS,3,ELM,26,42.3,0.215,-0.024,0.444
+OPS,4,Línea base,27,40.7,0.0,0.0,0.0
+OPS,4,Persistencia,27,29.6,0.0,-0.235,0.265
+OPS,4,SARIMA,27,51.9,0.314,-0.002,0.578
+OPS,4,XGBoost,27,48.1,0.267,0.026,0.515
+OPS,4,ELM,27,33.3,0.103,-0.131,0.333
