@@ -3,6 +3,7 @@
 Capstone Project I y II, Magíster en Ciencia de Datos, Universidad de Las Américas.
 
 **Autores:** Claudio Cárdenas Mansilla y Evelyn Sánchez Cabezas
+
 **Profesor guía:** Javier Contreras · **Profesora co-guía:** Elizabeth Curra
 
 El informe final está en [`docs/Informe_Capstone_II_FINAL.pdf`](docs/Informe_Capstone_II_FINAL.pdf) 
