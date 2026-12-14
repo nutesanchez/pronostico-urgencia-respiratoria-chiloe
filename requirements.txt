@@ -1,0 +1,15 @@
+# Dependencias usadas por los notebooks y scripts.
+# Para fijar versiones exactas, ejecutar en el mismo entorno donde corrieron
+# los notebooks (Colab):  pip freeze > requirements-lock.txt
+pandas
+numpy
+scipy
+openpyxl
+matplotlib
+seaborn
+statsmodels
+pmdarima
+scikit-learn
+xgboost
+# Solo para el notebook 16 (BFAST en R); requiere R instalado
+rpy2

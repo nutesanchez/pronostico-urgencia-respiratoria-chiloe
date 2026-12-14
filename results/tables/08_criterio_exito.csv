@@ -1,0 +1,11 @@
+Comparado con,Modelo,Cambio MAE (%),Cambio RMSE (%),Cumple criterio 15%
+Línea base 2018-2024,SARIMA completo,-53.7,-43.5,Sí
+Línea base 2018-2024,SARIMA pospandemia,-54.8,-49.7,Sí
+Línea base 2018-2024,XGBoost completo,-52.6,-44.3,Sí
+Línea base 2018-2024,XGBoost completo sin rezago 104,-51.6,-45.3,Sí
+Línea base 2018-2024,XGBoost pospandemia,-50.8,-42.7,Sí
+Línea base 2022-2024,SARIMA completo,-24.0,-7.9,No
+Línea base 2022-2024,SARIMA pospandemia,-25.9,-18.0,Sí
+Línea base 2022-2024,XGBoost completo,-22.2,-9.2,No
+Línea base 2022-2024,XGBoost completo sin rezago 104,-20.5,-10.9,No
+Línea base 2022-2024,XGBoost pospandemia,-19.3,-6.7,No

@@ -1,0 +1,6 @@
+Modelo,MAE,RMSE,MAPE (%),ME
+SARIMA,180.2,298.7,18.8,-25.9
+"SARIMA(1,0,1)(0,1,1)[52] (orden no validado, solo referencia)",155.5,230.1,16.6,-60.2
+ELM,209.2,309.4,23.3,-64.8
+XGBoost (semilla 123),167.2,265.7,18.6,-44.7
+XGBoost (mediana de 20 semillas),162.7,259.8,,

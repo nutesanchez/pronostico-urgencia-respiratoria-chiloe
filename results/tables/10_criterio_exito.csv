@@ -1,0 +1,25 @@
+Escenario,Línea base,Modelo,Cambio MAE (%),Cambio RMSE (%),Cumple
+Observada,2018-2024,SARIMA,-20.6,-12.5,No
+Observada,2018-2024,ELM,0.1,6.4,No
+Observada,2018-2024,XGBoost (semilla 123),-18.5,-14.3,No
+Observada,2018-2024,XGBoost (% de semillas que cumple),,,20%
+Observada,2022-2024,SARIMA,-26.6,-9.4,No
+Observada,2022-2024,ELM,-7.5,10.2,No
+Observada,2022-2024,XGBoost (semilla 123),-24.6,-11.2,No
+Observada,2022-2024,XGBoost (% de semillas que cumple),,,0%
+Observada,7 años sin pandemia,SARIMA,-17.3,-7.6,No
+Observada,7 años sin pandemia,ELM,4.3,12.3,No
+Observada,7 años sin pandemia,XGBoost (semilla 123),-15.0,-9.5,No
+Observada,7 años sin pandemia,XGBoost (% de semillas que cumple),,,0%
+Pospandemia,2018-2024,SARIMA,-8.5,1.8,No
+Pospandemia,2018-2024,ELM,6.2,5.4,No
+Pospandemia,2018-2024,XGBoost (semilla 123),-15.1,-9.5,No
+Pospandemia,2018-2024,XGBoost (% de semillas que cumple),,,0%
+Pospandemia,2022-2024,SARIMA,-15.4,5.4,No
+Pospandemia,2022-2024,ELM,-1.8,9.2,No
+Pospandemia,2022-2024,XGBoost (semilla 123),-21.5,-6.2,No
+Pospandemia,2022-2024,XGBoost (% de semillas que cumple),,,0%
+Pospandemia,7 años sin pandemia,SARIMA,-4.7,7.5,No
+Pospandemia,7 años sin pandemia,ELM,10.7,11.3,No
+Pospandemia,7 años sin pandemia,XGBoost (semilla 123),-11.5,-4.4,No
+Pospandemia,7 años sin pandemia,XGBoost (% de semillas que cumple),,,0%

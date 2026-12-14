@@ -1,0 +1,9 @@
+Modelo,MAE,RMSE,MAPE (%),ME,MAE bloques (media),MAE bloques (DE)
+Línea base 2018-2024,350.3,462.0,33.4,345.0,349.0,275.0
+Línea base 2022-2024,213.5,283.6,24.0,-112.1,213.5,159.3
+Línea base 2011-2019,319.6,423.1,30.8,314.2,319.0,243.0
+SARIMA completo,162.3,261.2,17.8,-41.9,163.5,165.9
+SARIMA pospandemia,158.2,232.5,17.3,-62.6,159.3,131.4
+XGBoost completo,166.1,257.4,18.8,-42.5,165.6,154.1
+XGBoost completo sin rezago 104,169.7,252.6,20.0,-47.2,169.6,137.9
+XGBoost pospandemia,172.3,264.5,19.9,-44.7,172.5,159.5

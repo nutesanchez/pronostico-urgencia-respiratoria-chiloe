@@ -1,0 +1,10 @@
+Línea base,Modelo,Cambio MAE (%),Cambio RMSE (%),Cumple,Semillas que cumplen (%)
+Línea base 2017-2023,SARIMA,-28.2,-28.3,Sí,
+Línea base 2017-2023,XGBoost (semilla 123),-32.6,-29.3,Sí,100.0
+Línea base 2017-2023,ELM,4.3,5.0,No,
+Línea base 2022-2023,SARIMA,-40.0,-44.3,Sí,
+Línea base 2022-2023,XGBoost (semilla 123),-43.6,-45.1,Sí,100.0
+Línea base 2022-2023,ELM,-12.7,-18.5,No,
+Línea base 6 años sin pandemia,SARIMA,-1.5,-12.5,No,
+Línea base 6 años sin pandemia,XGBoost (semilla 123),-7.5,-13.6,No,0.0
+Línea base 6 años sin pandemia,ELM,43.1,28.2,No,

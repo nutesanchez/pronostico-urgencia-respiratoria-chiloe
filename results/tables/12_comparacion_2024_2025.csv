@@ -1,0 +1,9 @@
+Año,Modelo,MAE,RMSE,% error cuadrático en 2 peores bloques,Cambio MAE (%),Cambio RMSE (%),Cumple 15%,Kappa Bortman 4 zonas
+2024,Línea base principal,123.1,171.3,63.1,,,,
+2024,SARIMA,121.2,150.0,37.6,-1.5,-12.5,No,0.068
+2024,XGBoost (semilla 123),113.9,147.9,49.2,-7.5,-13.6,No,0.27
+2024,ELM,176.2,219.5,41.2,43.1,28.2,No,0.073
+2025,Línea base principal,189.0,277.9,71.2,,,,
+2025,SARIMA,156.3,256.8,81.3,-17.3,-7.6,No,0.388
+2025,XGBoost (semilla 123),160.6,251.6,73.9,-15.0,-9.5,No,0.19
+2025,ELM,197.1,312.2,77.8,4.3,12.3,No,0.192

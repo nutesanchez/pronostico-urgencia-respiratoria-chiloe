@@ -1,0 +1,5 @@
+Prueba,Estadístico,p
+ADF (H0: raíz unitaria),-2.5967745879984023,0.0936657286016061
+KPSS (H0: estacionaria en nivel),0.612320100689987,0.021516354482728452
+"Ljung-Box, 52 rezagos (H0: sin autocorrelación)",6709.892049470597,0.0
+"Friedman, semanas 1-52 en 2011-2019 (H0: sin estacionalidad)",308.48251817910136,1.621002718498763e-38

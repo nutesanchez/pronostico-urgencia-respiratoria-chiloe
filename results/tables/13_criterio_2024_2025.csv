@@ -1,0 +1,28 @@
+Periodo,Línea base,Modelo,Cambio MAE (%),Cambio RMSE (%),Cumple,Semillas que cumplen (%)
+2024-2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",SARIMA,-10.8,-8.4,No,
+2024-2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",XGBoost (semilla 123),-12.1,-10.6,No,0.0
+2024-2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",ELM,19.4,16.8,No,
+2024-2025,Línea base 7 años previos (2017-2023 / 2018-2024),SARIMA,-23.8,-17.0,Sí,
+2024-2025,Línea base 7 años previos (2017-2023 / 2018-2024),XGBoost (semilla 123),-24.9,-19.0,Sí,95.0
+2024-2025,Línea base 7 años previos (2017-2023 / 2018-2024),ELM,2.0,5.9,No,
+2024-2025,Línea base pospandemia (2022-2023 / 2022-2024),SARIMA,-32.8,-23.4,Sí,
+2024-2025,Línea base pospandemia (2022-2023 / 2022-2024),XGBoost (semilla 123),-33.8,-25.2,Sí,100.0
+2024-2025,Línea base pospandemia (2022-2023 / 2022-2024),ELM,-10.0,-2.3,No,
+2024,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",SARIMA,-1.5,-12.5,No,
+2024,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",XGBoost (semilla 123),-7.5,-13.6,No,0.0
+2024,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",ELM,43.1,28.2,No,
+2024,Línea base 7 años previos (2017-2023 / 2018-2024),SARIMA,-28.2,-28.3,Sí,
+2024,Línea base 7 años previos (2017-2023 / 2018-2024),XGBoost (semilla 123),-32.6,-29.3,Sí,100.0
+2024,Línea base 7 años previos (2017-2023 / 2018-2024),ELM,4.3,5.0,No,
+2024,Línea base pospandemia (2022-2023 / 2022-2024),SARIMA,-40.0,-44.3,Sí,
+2024,Línea base pospandemia (2022-2023 / 2022-2024),XGBoost (semilla 123),-43.6,-45.1,Sí,100.0
+2024,Línea base pospandemia (2022-2023 / 2022-2024),ELM,-12.7,-18.5,No,
+2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",SARIMA,-16.8,-6.9,No,
+2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",XGBoost (semilla 123),-15.0,-9.5,No,0.0
+2025,"Línea base sin pandemia (6 años en 2024, 7 en 2025)",ELM,4.3,12.3,No,
+2025,Línea base 7 años previos (2017-2023 / 2018-2024),SARIMA,-20.1,-11.9,No,
+2025,Línea base 7 años previos (2017-2023 / 2018-2024),XGBoost (semilla 123),-18.5,-14.3,No,20.0
+2025,Línea base 7 años previos (2017-2023 / 2018-2024),ELM,0.1,6.4,No,
+2025,Línea base pospandemia (2022-2023 / 2022-2024),SARIMA,-26.2,-8.7,No,
+2025,Línea base pospandemia (2022-2023 / 2022-2024),XGBoost (semilla 123),-24.6,-11.2,No,0.0
+2025,Línea base pospandemia (2022-2023 / 2022-2024),ELM,-7.5,10.2,No,

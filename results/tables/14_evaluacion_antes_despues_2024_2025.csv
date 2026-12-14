@@ -1,0 +1,19 @@
+Periodo,Modelo,MAE,RMSE,Cambio MAE (%),Cambio RMSE (%),Cumple 15%,MAE media 20 semillas,DE semillas,Semillas que cumplen (%)
+2024-2025,Línea base,156.4,231.3,,,,,,
+2024-2025,SARIMA,139.4,211.9,-10.8,-8.4,No,,,
+2024-2025,XGBoost actual (semilla 123),137.5,206.8,-12.1,-10.6,No,137.9,3.2,0.0
+2024-2025,XGBoost ajustado (semilla 123),165.6,233.4,5.9,0.9,No,149.6,7.6,0.0
+2024-2025,ELM actual,186.7,270.3,19.4,16.8,No,,,
+2024-2025,ELM ajustado,181.5,265.1,16.1,14.6,No,,,
+2024,Línea base,123.1,171.3,,,,,,
+2024,SARIMA,121.2,150.0,-1.5,-12.5,No,,,
+2024,XGBoost actual (semilla 123),113.9,147.9,-7.5,-13.6,No,112.8,4.1,0.0
+2024,XGBoost ajustado (semilla 123),152.7,183.6,24.0,7.2,No,136.1,11.9,0.0
+2024,ELM actual,176.2,219.5,43.1,28.2,No,,,
+2024,ELM ajustado,162.0,208.5,31.6,21.7,No,,,
+2025,Línea base,189.0,277.9,,,,,,
+2025,SARIMA,157.3,258.6,-16.8,-6.9,No,,,
+2025,XGBoost actual (semilla 123),160.6,251.6,-15.0,-9.5,No,162.6,5.6,0.0
+2025,XGBoost ajustado (semilla 123),178.2,273.6,-5.7,-1.5,No,162.9,5.9,0.0
+2025,ELM actual,197.1,312.2,4.3,12.3,No,,,
+2025,ELM ajustado,200.7,310.8,6.2,11.8,No,,,

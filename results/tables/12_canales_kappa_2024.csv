@@ -1,0 +1,10 @@
+Canal,Modelo,Concordancia (%),Kappa,Kappa ponderado,"Kappa ≥ 0,6"
+OPS,SARIMA,55.8,0.361,0.389,No
+OPS,XGBoost (semilla 123),55.8,0.33,0.362,No
+OPS,ELM,40.4,0.187,0.135,No
+Bortman4,SARIMA,44.2,0.068,0.188,No
+Bortman4,XGBoost (semilla 123),55.8,0.27,0.363,No
+Bortman4,ELM,38.5,0.073,0.086,No
+Bortman3,SARIMA,69.2,-0.022,0.023,No
+Bortman3,XGBoost (semilla 123),76.9,0.349,0.383,No
+Bortman3,ELM,69.2,0.257,0.139,No

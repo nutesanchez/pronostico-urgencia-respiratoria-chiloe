@@ -1,0 +1,4 @@
+Comparación,Mediana A,Mediana B,p (Bonferroni),Efecto (r biserial)
+Prepandemia vs Pandemia,623.5,148.0,7.33108082826338e-44,0.86
+Prepandemia vs Pospandemia,623.5,1080.0,1.5428976176144787e-33,-0.67
+Pandemia vs Pospandemia,148.0,1080.0,1.2151693063903367e-39,-0.98

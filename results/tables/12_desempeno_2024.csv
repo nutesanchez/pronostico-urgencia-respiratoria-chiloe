@@ -1,0 +1,9 @@
+Modelo,MAE,RMSE,MAPE (%),ME,MAE bloques (media),MAE bloques (DE)
+Línea base 2017-2023,168.9,209.2,18.0,131.5,168.9,100.2
+Línea base 2022-2023,201.9,269.4,20.8,-142.1,201.9,165.4
+Línea base 6 años sin pandemia,123.1,171.3,13.7,60.8,123.1,100.8
+SARIMA,121.2,150.0,14.1,21.8,121.2,53.2
+ELM,176.2,219.5,19.5,33.3,176.2,87.6
+XGBoost (semilla 123),113.9,147.9,13.9,-5.2,113.9,66.4
+XGBoost (media de 20 semillas),112.8,148.9,,,,
+XGBoost (mediana de 20 semillas),113.2,148.3,,,,

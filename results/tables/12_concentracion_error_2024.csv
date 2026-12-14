@@ -1,0 +1,5 @@
+Modelo,Dos peores bloques,% del error cuadrático,Bloques mejores que la línea base
+Línea base 6 años sin pandemia,13 y 7,63.1,-
+SARIMA,9 y 7,37.6,4
+XGBoost (semilla 123),7 y 9,49.2,5
+ELM,13 y 6,41.2,4

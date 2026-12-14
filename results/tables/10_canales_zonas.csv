@@ -1,0 +1,7 @@
+Referencia,Canal,Éxito,Seguridad,Alerta,Epidemia,Captura alta demanda (%),Semanas bajas fuera de epidemia (%),Cambios de zona
+7 años sin pandemia,OPS,15,10,12,16,100.0,76.9,25
+7 años sin pandemia,Bortman4,12,15,16,10,100.0,88.5,18
+7 años sin pandemia,Bortman3,12,31,0,10,66.7,88.5,13
+2018-2024,OPS,2,18,13,20,100.0,69.2,14
+2018-2024,Bortman4,0,1,45,7,100.0,88.5,8
+2018-2024,Bortman3,0,46,0,7,50.0,88.5,6

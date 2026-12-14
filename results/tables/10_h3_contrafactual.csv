@@ -1,0 +1,4 @@
+,MAE observada,MAE contrafactual
+SARIMA,156.3,155.2
+ELM,197.1,198.2
+XGBoost (semilla 123),160.6,149.0

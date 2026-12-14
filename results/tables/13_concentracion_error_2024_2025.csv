@@ -1,0 +1,5 @@
+Modelo,Cuatro peores bloques,% del error cuadrático (4 de 26 bloques),Bloques mejores que la línea base
+Línea base,"13, 19, 24, 25",69.6,-
+SARIMA,"7, 9, 24, 25",70.5,13
+XGBoost (semilla 123),"7, 24, 25, 26",71.2,14
+ELM,"6, 13, 24, 25",65.9,10
