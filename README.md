@@ -5,7 +5,7 @@ Capstone Project I y II, Magíster en Ciencia de Datos, Universidad de Las Amér
 **Autores:** Claudio Cárdenas Mansilla y Evelyn Sánchez Cabezas
 **Profesor guía:** Javier Contreras · **Profesora co-guía:** Elizabeth Curra
 
-El informe final está en [`docs/Informe_Capstone_II_FINAL.pdf`](docs/Informe_Capstone_II_FINAL.pdf) y la presentación final en [`docs/Presentacion_Capstone_II_Ronda3_final.pptx`](docs/Presentacion_Capstone_II_Ronda3_final.pptx).
+El informe final está en [`docs/Informe_Capstone_II_FINAL.pdf`](docs/Informe_Capstone_II_FINAL.pdf) 
 
 ## Descripción
 
@@ -28,7 +28,7 @@ El proyecto compara tres modelos univariados de series temporales (SARIMA, ELM y
 ├── results/
 │   ├── figures/      Figuras generadas por los notebooks (prefijo = número del notebook)
 │   └── tables/       Tablas generadas por los notebooks (prefijo = número del notebook)
-├── docs/             Informe final y presentación
+├── docs/             Informe final 
 ├── requirements.txt
 └── README.md
 ```
